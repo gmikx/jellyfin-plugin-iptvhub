@@ -9,6 +9,14 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.2.2.1",
+        "changelog": "Full Changelog: https://github.com/gmikx/jellyfin-plugin-iptvhub/compare/v1.2.2.0...v1.2.2.1",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/gmikx/jellyfin-plugin-iptvhub/releases/download/v1.2.2.1/IptvHub_1.2.2.1.zip",
+        "checksum": "0ef785aa415a6f5be81fac026264d9ac",
+        "timestamp": "2026-12-30T14:47:41Z"
+      },
+      {
         "version": "1.2.2.0",
         "changelog": "Fix: the plugin page now shows the right API key parameter (?ApiKey=…) for the playlist and guide export links.",
         "targetAbi": "12.4.0.0",
